@@ -25,7 +25,7 @@ DUO 是四类水下目标检测数据。该版本将轻量输入适配器与 YOL
 | AR@100 | 67.27% |
 | 海参 / 海胆 / 扇贝 / 海星 AP | 49.71% / 65.08% / 34.14% / 65.60% |
 
-由 val 选出的 best 为 epoch 99。融合后模型 2,698,422 参数，框架估算 9.83 GFLOPs；A100 FP32 单图前向 P50 10.14 ms，不含 I/O 和 NMS。`results/full_test.json` 保存未四舍五入的值；`results/results.csv` 是逐轮训练记录；`results/experiment_report.md` 给出详细实验报告。测试用置信度 0.001、NMS IoU 0.7、导出最多 300 框；COCO maxDets=[1,10,100]。
+由 val 选出的 best 为 epoch 99。融合后模型 2,698,422 参数，框架估算 9.83 GFLOPs；A100 FP32 单图前向 P50 10.14 ms，不含 I/O 和 NMS。`results/full_test.json` 保存未四舍五入的值；`results/results.csv` 是逐轮训练记录；`results/module_diagnostics.jsonl` 是模块诊断；`results/experiment_report.md` 给出详细实验报告。测试用置信度 0.001、NMS IoU 0.7、导出最多 300 框；COCO maxDets=[1,10,100]。
 
 ## 如何复现与读懂限制
 

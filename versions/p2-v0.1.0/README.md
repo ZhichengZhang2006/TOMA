@@ -34,7 +34,7 @@ DUO train/val/test 为 5,676/631/1,111，当前仅使用前两项。640 输入�
 
 ## 独立复评质量门禁失败
 
-`evaluate_p2.py` 对 best checkpoint 重新验证时，R0/R2/R6 的干净集 AP 分别为 62.01%/57.05%/59.93%，与选模期间的 63.28%/61.67%/62.61% 不一致。独立复评日志分别出现 366/751/690 次 `NMS time limit exceeded`。`summarize_p2.py` 因此于 2026-12-07（北京时间）拒绝生成 `primary_summary.json`。原始 `posteval_robustness.json` 与 `posteval_efficiency.json` 仅为待审计记录，**不能据此宣称合成退化鲁棒性优势**。选模记录未见相同 NMS 警告；仍应在修复后独立复核。
+`evaluate_p2.py` 对 best checkpoint 重新验证时，R0/R2/R6 的干净集 AP 分别为 62.01%/57.05%/59.93%，与选模期间的 63.28%/61.67%/62.61% 不一致。`results/*/evaluate.log` 分别出现 366/751/690 次 `NMS time limit` 警告。`summarize_p2.py` 因此于 2026-12-07（北京时间）拒绝生成 `primary_summary.json`。原始 `posteval_robustness.json` 与 `posteval_efficiency.json` 仅为待审计记录，**不能据此宣称合成退化鲁棒性优势**。选模记录未见相同 NMS 警告；仍应在修复后独立复核。每组 `train.log` 和 `evaluate.log` 都保留在各自结果目录。
 
 P1 best 的 D0–D4 输入干预诊断存于 `results/legacy_val_diagnostics.json`，是固定旧检查点诊断，不能当成重新训练的消融收益。
 
