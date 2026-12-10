@@ -1,0 +1,8 @@
+{
+  "custom_model_checkpoint_loaded": true,
+  "adapter_parameters_present": true,
+  "no_boxes_in_inference": true,
+  "controller_buffers_restored": true,
+  "controller_counters_restored": true,
+  "smoke_only": true
+}
