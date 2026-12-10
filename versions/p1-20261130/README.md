@@ -6,7 +6,7 @@ DUO 是四类水下目标检测数据。该版本将轻量输入适配器与 YOL
 
 ## 代码与模块
 
-`src/prepare_data.py` 核查 COCO 标注、去除与 test 近似的训练候选并创建 YOLO 数据副本；`src/duo_task_modules.py` 实现 TDMA、框中心热图路由和反事实扰动/一致性函数；`src/duo_model.py` 将适配器、YOLO 检测器和辅助损失接在一起；`src/duo_trainer.py` 管训练日程与梯度权重；`src/run_experiment.py` 启动训练；`src/evaluation.py` 运行测试。`src/check_modules.py` 是接口自检；`src/Watch-DUO.ps1` 显示训练进度。
+`src/prepare_data.py` 核查 COCO 标注、去除与 test 近似的训练候选并创建 YOLO 数据副本；`src/duo_task_modules.py` 实现 TDMA、框中心热图路由和反事实扰动/一致性函数；`src/duo_model.py` 将适配器、YOLO 检测器和辅助损失接在一起；`src/duo_trainer.py` 管训练日程与梯度权重；`src/run_experiment.py` 启动训练；`src/evaluation.py` 运行测试。`src/check_modules.py` 是接口自检；`src/Watch-DUO.ps1` 显示训练进度。`docs/original_module_code.md` 与 `docs/original_experiment_guide.md` 是最初提供的设计材料；执行以 `src/` 的实际代码和 `config/` 中的实际协议为准。
 
 - **TDMA**：像素重排与轻量卷积预测 RGB 增益/偏移，以及 2/4/8 像素尺度频带的跨通道修正。参数 115,490，输出从近似恒等开始。
 - **BFFR**：从 GT 框生成尺度相关热图，监督前景路由；路由控制学习到的细节修正，推理时由网络自身预测。
