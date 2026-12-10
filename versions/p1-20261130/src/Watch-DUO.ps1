@@ -1,4 +1,4 @@
-$ErrorActionPreference='Continue'
+﻿$ErrorActionPreference='Continue'
 Set-Location -LiteralPath $PSScriptRoot
 $Host.UI.RawUI.WindowTitle='DUO-Task 完整模型训练'
 $last=''
