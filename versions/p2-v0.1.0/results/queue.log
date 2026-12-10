@@ -1,0 +1,23 @@
+2026-12-03T18:00:20+00:00 START 3562d9b3a649da678f9ab8f1e12a7aa012180715 gpu=0
+2026-12-03T18:00:28+00:00 FAILED legacy_diagnostics status=1
+2026-12-03T18:00:59+00:00 START 3562d9b3a649da678f9ab8f1e12a7aa012180715 gpu=0
+2026-12-03T18:02:38+00:00 DONE legacy_diagnostics
+2026-12-03T18:02:38+00:00 START R0_training
+2026-12-03T22:37:51+00:00 DONE R0_training
+2026-12-03T22:37:51+00:00 START R2_training
+2026-12-04T05:19:09+00:00 DONE R2_training
+2026-12-04T05:19:09+00:00 START R6_training
+2026-12-06T18:54:30+00:00 DONE R6_training
+2026-12-06T18:54:30+00:00 START R0_validation_and_efficiency
+2026-12-06T19:44:43+00:00 DONE R0_validation_and_efficiency
+2026-12-06T19:44:43+00:00 START R2_validation_and_efficiency
+2026-12-06T20:48:31+00:00 DONE R2_validation_and_efficiency
+2026-12-06T20:48:31+00:00 START R6_validation_and_efficiency
+2026-12-06T21:50:42+00:00 DONE R6_validation_and_efficiency
+Traceback (most recent call last):
+  File "summarize_p2.py", line 60, in <module>
+    main()
+  File "summarize_p2.py", line 37, in main
+    raise ValueError("Independent validation differs from selection metrics")
+ValueError: Independent validation differs from selection metrics
+2026-12-06T21:50:44+00:00 FAILED summary status=1

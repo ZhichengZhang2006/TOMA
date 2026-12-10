@@ -1,0 +1,9 @@
+names:
+  0: holothurian
+  1: echinus
+  2: scallop
+  3: starfish
+path: /home/user/Dete-UIE/data/duo
+test: images/test
+train: images/train
+val: images/val
